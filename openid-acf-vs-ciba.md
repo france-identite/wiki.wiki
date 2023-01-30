@@ -162,7 +162,7 @@ sequenceDiagram
 
     client -->> ad : notifie France Identité qu'il faut procéder<br>à l'authentification
 
-    note left of client : le service confirme qu'une session <br>d'authentification est démarrée, <br>indicant au téléphone de<br>procéder à l'authentification<br>de l'usager
+    note left of client : le service confirme qu'une session <br>d'authentification est démarrée, <br>indiquant au téléphone de<br>procéder à l'authentification<br>de l'usager
 
 
     ad ->> op : authentification<br>et consentement
